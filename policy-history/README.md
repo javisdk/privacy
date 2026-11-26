@@ -5,7 +5,8 @@ La política vigente está en [`../index.html`](../index.html). Cada versión an
 <!-- POLICY_HISTORY_TABLE_START -->
 | Versión de la app | Estado | Revisión | Política |
 | --- | --- | --- | --- |
-| 1.27 | Vigente | 14 de noviembre de 2026 | [Política actual](../index.html) |
+| 1.28 | Vigente | 26 de noviembre de 2026 | [Política actual](../index.html) |
+| 1.27 | Archivada | 14 de noviembre de 2026 | [Política archivada](../version-1.27.html) |
 | 1.26 | Archivada | 9 de noviembre de 2026 | [Política archivada](../version-1.26.html) |
 | 1.25 | Archivada | 6 de noviembre de 2026 | [Política archivada](../version-1.25.html) |
 | 1.24 | Archivada | 6 de noviembre de 2026 | [Política archivada](../version-1.24.html) |
